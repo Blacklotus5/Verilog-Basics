@@ -1,0 +1,6 @@
+*.out
+*.vvp
+*.vcd
+Programs/hf
+.DS_Store
+Thumbs.db
